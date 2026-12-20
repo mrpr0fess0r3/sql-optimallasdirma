@@ -1,0 +1,28 @@
+{
+  "database": "lab_flights",
+  "schema": "repeat_trial",
+  "n": 336776,
+  "schedule": "ABBABAAB",
+  "warmup": 2,
+  "repetitions": 5,
+  "seed": 666,
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "psycopg": "3.2.9",
+  "platform": "Linux x86_64",
+  "settings": {
+    "server_version": "16.2",
+    "block_size": "8192",
+    "shared_buffers": "128MB",
+    "work_mem": "16MB",
+    "random_page_cost": "4",
+    "seq_page_cost": "1",
+    "effective_cache_size": "4GB",
+    "max_parallel_workers_per_gather": "0",
+    "jit": "off",
+    "default_statistics_target": "1200"
+  },
+  "heap_bytes": 23134208,
+  "date_correlation": 0.07516471
+}

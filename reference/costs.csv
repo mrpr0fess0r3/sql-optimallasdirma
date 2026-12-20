@@ -1,0 +1,4 @@
+index_name,bytes,build_ms,query,saving_ms,illustrative_runs
+ix_day,2473984.00000,87.16269,Q2,16.28650,6.00000
+ix_long_delay,106496.00000,18.21933,Q3,18.06250,2.00000
+ix_route_date,13697024.00000,465.94011,Q1,16.40500,29.00000

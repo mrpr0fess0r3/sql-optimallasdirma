@@ -1,0 +1,50 @@
+{
+  "raw_rows": 336776,
+  "raw_columns": 19,
+  "duplicates": 0,
+  "invalid": 0,
+  "clean_rows": 336776,
+  "clean_columns": 10,
+  "missing_raw": {
+    "year": 0,
+    "month": 0,
+    "day": 0,
+    "dep_time": 8255,
+    "sched_dep_time": 0,
+    "dep_delay": 8255,
+    "arr_time": 8713,
+    "sched_arr_time": 0,
+    "arr_delay": 9430,
+    "carrier": 0,
+    "flight": 0,
+    "tailnum": 2512,
+    "origin": 0,
+    "dest": 0,
+    "air_time": 9430,
+    "distance": 0,
+    "hour": 0,
+    "minute": 0,
+    "time_hour": 0
+  },
+  "missing_clean": {
+    "source_row": 0,
+    "flight_date": 0,
+    "origin": 0,
+    "dest": 0,
+    "carrier": 0,
+    "flight_no": 0,
+    "dep_delay": 8255,
+    "arr_delay": 9430,
+    "air_min": 9430,
+    "distance_mi": 0
+  },
+  "negative_delays": {
+    "dep_delay": 183575,
+    "arr_delay": 188933
+  },
+  "nunique": {
+    "origin": 3,
+    "dest": 105,
+    "carrier": 16
+  }
+}
