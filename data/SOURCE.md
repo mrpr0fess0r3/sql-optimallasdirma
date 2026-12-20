@@ -15,4 +15,4 @@ Arxivin SHA-256 dəyəri
 b6b5560eeae070d89916f5d6b7019179c07d97cef3a61db0887ca9cf78a7ad5d
 ```
 
-`flights_clean.csv` faylını `src/prepare.py` yaradır. Hər sətrin ilkin mövqeyi `source_row` sütununda saxlanır. Planlaşdırılmış gün yerli tarixdir. Mənfi gecikmə vaxtından əvvəl uçuşu və ya enişi bildirir. Boş gecikmə müşahidə olunmamış göstəricidir. `distance_mi` mil, `air_min`, `dep_delay` və `arr_delay` dəqiqə ilə ölçülür. `flight_no` yalnız reys nömrəsidir və təkbaşına sətri müəyyən etmir.
+`flights_clean.csv` faylını `src/prepare.py` yaradır. Hazır nüsxə `flights_clean.csv.gz` şəklində itkisiz sıxılıb. Hər sətrin ilkin mövqeyi `source_row` sütununda saxlanır. Planlaşdırılmış gün yerli tarixdir. Mənfi gecikmə vaxtından əvvəl uçuşu və ya enişi bildirir. Boş gecikmə müşahidə olunmamış göstəricidir. `distance_mi` mil, `air_min`, `dep_delay` və `arr_delay` dəqiqə ilə ölçülür. `flight_no` yalnız reys nömrəsidir və təkbaşına sətri müəyyən etmir.

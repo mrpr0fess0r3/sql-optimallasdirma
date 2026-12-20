@@ -148,7 +148,7 @@ def analyse(folder: Path):
     costs["illustrative_runs"] = np.ceil(costs.build_ms / costs.saving_ms.where(costs.saving_ms>0))
     costs.to_csv(folder / "costs.csv", float_format="%.5f")
     source = folder / "flights_clean.csv"
-    data = pd.read_csv(source if source.exists() else ROOT/"data"/"flights_clean.csv")
+    data = pd.read_csv(source if source.exists() else ROOT/"data"/"flights_clean.csv.gz")
     by_airport = data.groupby("origin").dep_delay.agg(
         observed="count", long_delays=lambda x: x.ge(180).sum())
     by_airport["pct"] = 100*by_airport.long_delays/by_airport.observed

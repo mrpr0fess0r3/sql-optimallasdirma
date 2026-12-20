@@ -24,7 +24,7 @@ class Audit(unittest.TestCase):
         self.assertEqual(self.f.arr_delay.isna().sum(), 9430)
         self.assertEqual(self.f.arr_delay.min(), -86)
         self.assertEqual(self.f.source_row.nunique(), len(self.f))
-        supplied = pd.read_csv(ROOT/"data"/"flights_clean.csv", parse_dates=["flight_date"])
+        supplied = pd.read_csv(ROOT/"data"/"flights_clean.csv.gz", parse_dates=["flight_date"])
         pd.testing.assert_frame_equal(supplied, self.f, check_dtype=False)
 
     def test_corrupt_example(self):
