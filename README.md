@@ -15,7 +15,7 @@ Bu rəqəmlər bir PostgreSQL 16.2 mühitində, məlumatlar buferdə olduğu vax
 
 ![Q1, Q2 və Q3 üzrə median müddətlər](reference/charts/2_time.png)
 
-[Ölçmələr](reference/timings.csv) · [İcra planları](reference/plans/) · [Verilənlərin mənbəyi](data/SOURCE.md) · [Müdafiə üçün qeydlər](MUDAFIE.md)
+[Ölçmələr](reference/timings.csv) · [İcra planları](reference/plans/) · [Verilənlərin mənbəyi](data/SOURCE.md)
 
 ## Qovluqlar və sənədlər
 
